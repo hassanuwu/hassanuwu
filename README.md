@@ -35,4 +35,5 @@ I like the point where hardware, software and maths meet.
 
 Have a project in mind? I'd love to hear about it.
 
-📧 **Email:** [hassanferooz04@gmail.com](mailto:hassanferooz04@gmail.com)
+📧 **Email:** [hassanferooz04@gmail.com](mailto:hassanferooz04@gmail.com)<br>
+💼 **LinkedIn:** [muhammad-hassan](https://www.linkedin.com/in/muhammad-hassan-02a4a5371)
