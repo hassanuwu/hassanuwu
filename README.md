@@ -33,4 +33,6 @@ I like the point where hardware, software and maths meet.
 
 ### Get in touch
 
-Have a project in mind? Open an issue on any of my repos or message me here on GitHub.
+Have a project in mind? I'd love to hear about it.
+
+📧 **Email:** [hassanferooz04@gmail.com](mailto:hassanferooz04@gmail.com)
