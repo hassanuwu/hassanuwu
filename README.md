@@ -66,18 +66,18 @@ I like the point where hardware, software and maths meet.
       <sub>Python · autograd · backpropagation</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://hassanuwu.github.io/spatter/"><img src="https://raw.githubusercontent.com/hassanuwu/spatter/main/result.png" width="100%" alt="Spatter" /></a>
-      <h4><a href="https://github.com/hassanuwu/spatter">Spatter</a> · <a href="https://hassanuwu.github.io/spatter/">demo ↗</a></h4>
-      Works out where paint drops came from using only the stains and a small gradient engine.<br>
-      <sub>Python · optimisation · physics</sub>
+      <a href="https://github.com/hassanuwu/hassanuwu/blob/main/assets/sentinel.svg"><img src="https://raw.githubusercontent.com/hassanuwu/hassanuwu/main/assets/sentinel.svg" width="100%" alt="Sentinel" /></a>
+      <h4>Sentinel · <sub><img src="https://img.shields.io/badge/in_development-2CB67D?style=flat-square" alt="In development" /></sub></h4>
+      A pocket network operations centre for Android. Finds every device on your Wi-Fi, tracks latency live and flags anything unknown.<br>
+      <sub>Kotlin · Jetpack Compose · Room · Hilt · WorkManager</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/hassanuwu/housing"><img src="https://raw.githubusercontent.com/hassanuwu/housing/main/images/calculator.png" width="100%" alt="Housing" /></a>
-      <h4><a href="https://github.com/hassanuwu/housing">Housing</a></h4>
-      House price prediction for Bahria Town Rawalpindi, comparing linear, polynomial, KNN and decision tree regression.<br>
-      <sub>Python · scikit-learn · Jupyter</sub>
+      <a href="https://github.com/hassanuwu/lumen"><img src="https://github.com/user-attachments/assets/c6b82437-00ce-47af-b4d2-291db96b3cfd" width="100%" alt="Lumen Studio" /></a>
+      <h4><a href="https://github.com/hassanuwu/lumen">Lumen Studio</a></h4>
+      Site for my AI video ad studio for beauty, wellness and fitness brands. One file, no frameworks: an outline that travels between sections, goo-filter transitions and 3D phone mockups.<br>
+      <sub>HTML · CSS · JavaScript · SVG animation</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/hassanuwu/loom"><img src="https://github.com/user-attachments/assets/9736c4e0-983a-4d9c-8610-d911acbcd150" width="100%" alt="Loom" /></a>
